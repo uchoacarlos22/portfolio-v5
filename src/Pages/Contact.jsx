@@ -44,7 +44,7 @@ const ContactPage = () => {
 
     try {
       // Ganti dengan email Anda di FormSubmit
-      const formSubmitUrl = 'https://formsubmit.co/carlos.uchoa.dev@gmail.com';
+      const formSubmitUrl = 'https://formsubmit.co/carlosuchoa22@yahoo.com.br';
 
       // Siapkan data form untuk FormSubmit
       const submitData = new FormData();
