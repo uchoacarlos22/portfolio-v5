@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import Swal from 'sweetalert2';
 import PropTypes from 'prop-types';
+import { projectsData } from "../data/portfolioData";
 
 const TECH_ICONS = {
   React: Globe,
@@ -102,15 +103,20 @@ const ProjectDetails = () => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    const storedProjects = JSON.parse(localStorage.getItem("projects")) || [];
-    const selectedProject = storedProjects.find((p) => String(p.id) === id);
+    // Find project from static data first, fallback to localStorage
+    let selectedProject = projectsData.find((p) => String(p.id) === id);
+    
+    if (!selectedProject) {
+      const storedProjects = JSON.parse(localStorage.getItem("projects")) || [];
+      selectedProject = storedProjects.find((p) => String(p.id) === id);
+    }
     
     if (selectedProject) {
       const enhancedProject = {
         ...selectedProject,
         Features: selectedProject.Features || [],
         TechStack: selectedProject.TechStack || [],
-        Github: selectedProject.Github || 'https://github.com/EkiZR',
+        Github: selectedProject.Github || 'https://github.com/uchoacarlos22',
       };
       setProject(enhancedProject);
     }

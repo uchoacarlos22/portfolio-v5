@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Share2, User, Mail, MessageSquare, Send } from "lucide-react";
 import SocialLinks from "../components/SocialLinks";
-import Komentar from "../components/Commentar";
+import Testimonials from "../components/Testimonials";
 import Swal from "sweetalert2";
 import AOS from "aos";
 import "aos/dist/aos.css";
@@ -229,7 +229,7 @@ const ContactPage = () => {
           </div>
 
           <div className="  bg-white/5 backdrop-blur-xl rounded-3xl p-3 py-3 md:p-10 md:py-8 shadow-2xl transform transition-all duration-500 hover:shadow-[#6366f1]/10">
-            <Komentar />
+            <Testimonials />
           </div>
         </div>
       </div>
